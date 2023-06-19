@@ -6,6 +6,7 @@ The TriaxSchwarszchild_wiki_4 seems to have run out of memory, so we created thi
 
 Meetings:
 
+- [[meeting 2023 06 15]]: (WORK IN PROGRESS): Digging into literature on sqrt(2Nkin)/uncertainty approaches; more summary plots following meeting revisions
 - [[meeting 2023 06 13]]: Sample summary plots for paper, axisymmetric meff pre-factor exploration
 - [[meeting 2023 06 08]]: Historical Axisymmetric and Triaxial Summary Plots
 - [[meeting 2023 06 07]]: Designer chi2 cutoffs, exploring particularly strange chi2+Norb model diagnostics
