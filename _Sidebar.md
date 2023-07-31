@@ -15,5 +15,7 @@
 ## TriOS_Tools Wiki
 [TriOS_Tools Wiki 1 - 10/2022 -> ](https://github.com/cmliepold/TriOS_Tools/wiki)
 
-[Home](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/)  
+[N2693 Mocks](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/)  
+[N57](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N57)  
+[N315](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N315)  
 [Mocks](https://github.com/cmliepold/TriaxSchwarzschild_wiki_4/wiki/Mocks)
