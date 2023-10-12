@@ -8,6 +8,7 @@ The TriaxSchwarszchild_wiki_4 seems to have run out of memory, so we created thi
 
 Meetings:
 
+- [[meeting 2023 10 12]]: Sanity plots + cornerplots for discussion
 - [[meeting 2023 09 05]]: Coverage probability broken down for meeting 
 - [[meeting 2023 08 01]]: Coverage probability plot for sqrt(2Nkin) case
 - [[meeting 2023 07 20]]: Miscellaneous summary plots for discussion
