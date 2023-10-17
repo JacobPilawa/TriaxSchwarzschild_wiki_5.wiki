@@ -8,7 +8,7 @@ The TriaxSchwarszchild_wiki_4 seems to have run out of memory, so we created thi
 
 Meetings:
 
-- [[meeting 2023 10 13]]: Visualizing Table 2
+- [[meeting 2023 10 17]]: Visualizing Table 2
 - [[meeting 2023 10 13]]: Equivalent Cutoffs to Obtain Approximately Equal Uncertainties
 - [[meeting 2023 10 12]]: Sanity plots + cornerplots for discussion
 - [[meeting 2023 09 05]]: Coverage probability broken down for meeting 
