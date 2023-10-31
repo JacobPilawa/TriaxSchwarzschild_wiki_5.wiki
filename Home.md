@@ -8,7 +8,7 @@ The TriaxSchwarszchild_wiki_4 seems to have run out of memory, so we created thi
 
 Meetings:
 
-- [[meeting 2023 10 26]]: Updated beta profiles + orbit fractions, updates on correlations with M15
+- [[meeting 2023 10 31]]: Updated beta profiles + orbit fractions, updates on correlations with M15
 - [[meeting 2023 10 26]]: Beta profiles, orbit fractions, diagnostics on input kinematics
 - [[meeting 2023 10 18]]: Tabulating Equivalent Cutoffs for All Parameters
 - [[meeting 2023 10 17]]: Visualizing Table 2
