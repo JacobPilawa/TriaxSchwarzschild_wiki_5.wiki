@@ -8,6 +8,7 @@ The TriaxSchwarszchild_wiki_4 seems to have run out of memory, so we created thi
 
 Meetings:
 
+- [[meeting 2023 11 08]]: Draft beta plot for paper + diagnostics on beta ranges and 3d intrinsic sigma
 - [[meeting 2023 11 02]]: Extensive model diagnositcs + trying to diagnose beta profiles + weight distributions
 - [[meeting 2023 10 31]]: Updated beta profiles + orbit fractions, updates on correlations with M15
 - [[meeting 2023 10 26]]: Beta profiles, orbit fractions, diagnostics on input kinematics
