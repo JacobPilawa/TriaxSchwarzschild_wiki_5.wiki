@@ -2,7 +2,7 @@
 
 * Some of the plots didn't fit in the previous bullet -- here they are:
 
-<details> <summary> </summary> 
+<details> <summary> Larger versions of enclosed mass plots for legibility </summary> 
 
 
 
