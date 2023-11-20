@@ -8,6 +8,7 @@ The TriaxSchwarszchild_wiki_4 seems to have run out of memory, so we created thi
 
 Meetings:
 
+- [[meeting 2023 11 20]]: Intrinsic sigma range plots + completeness
 - [[meeting 2023 11 16 part2]]: Additional plots which did not fit in previous bullet
 - [[meeting 2023 11 16]]: Production beta update + enclosed mass profiles
 - [[meeting 2023 11 08]]: Draft beta plot for paper + diagnostics on beta ranges and 3d intrinsic sigma
