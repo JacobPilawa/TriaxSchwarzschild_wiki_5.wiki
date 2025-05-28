@@ -11,7 +11,8 @@
 [TriaxSchwarzschild Wiki 2 - 11/2018 -> 05/2019](https://github.com/EmilyLiepold/TriaxSchwarzschild_fork_fork/wiki)\
 [TriaxSchwarzschild Wiki 3 - 05/2019 -> 12/2019](https://github.com/EmilyLiepold/TriaxSchwarzschild_wiki_3/wiki)\
 [TriaxSchwarzschild Wiki 4 - 12/2019 -> 06/2023](https://github.com/EmilyLiepold/TriaxSchwarzschild_wiki_4/wiki)\
-[TriaxSchwarzschild Wiki 5 - 06/2023 ->        ](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki)
+[TriaxSchwarzschild Wiki 5 - 06/2023 -> 05/2025       ](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki)\
+[TriaxSchwarzschild Wiki 6 - 05/2025 ->               ](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki)
 
 ## TriOS_Tools Wiki
 [TriOS_Tools Wiki 1 - 10/2022 -> ](https://github.com/EmilyLiepold/TriOS_Tools/wiki)
@@ -20,6 +21,7 @@
 [N57](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N57)  
 [N315](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N315)    
 [N410](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N410)    
+[N410 (2025, Continued)](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_6/wiki/N410)    
 [N545/N547](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N545)    
 [N777](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N777)  
 [N4874](https://github.com/JacobPilawa/TriaxSchwarzschild_wiki_5/wiki/N4874)  
